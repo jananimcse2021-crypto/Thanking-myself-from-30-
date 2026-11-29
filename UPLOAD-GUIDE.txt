@@ -1,0 +1,9 @@
+UPLOAD GUIDE
+1. Extract this ZIP on your computer.
+2. In GitHub, open your repository > Add file > Upload files.
+3. Open this extracted folder and select its CONTENTS (Ctrl+A), then upload them.
+4. Make sure the hidden .github folder is included. If Windows does not show it, enable View > Show > Hidden items in File Explorer.
+5. Commit the files to the main branch.
+6. Open Actions > Build Android APK. If it has not started automatically, choose Run workflow.
+7. When the run is complete and green, open it and download the artifact named Thanking-Myself-from-30s-APK.
+8. Extract that artifact ZIP; install app-debug.apk on your Android phone.
